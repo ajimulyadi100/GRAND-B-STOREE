@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Grand B Store - Produk</title>
+<style>
+  :root{--bg:#f5f7fb;--card:#fff;--accent:#0b3d91;--price:#d90429}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:#0f172a}
+  header{background:linear-gradient(90deg,#071029,#0b3d91);color:white;padding:28px 16px;text-align:center}
+  header .brand{font-size:28px;font-weight:700;letter-spacing:0.4px}
+  header p{margin:8px 0 0;opacity:.9}
+  .container{max-width:980px;margin:22px auto;padding:0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 20px rgba(2,6,23,0.06);display:flex;flex-direction:column;min-height:320px}
+  .thumb{height:220px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff}
+  .thumb img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+  .meta{padding:10px 2px 0;flex:1;display:flex;flex-direction:column}
+  .meta h3{margin:0 0 8px;font-size:18px}
+  .price{color:var(--price);font-weight:800;margin-bottom:8px}
+  footer{margin-top:26px;padding:18px;text-align:center;color:#475569}
+  .actions{display:flex;gap:8px;align-items:center}
+  .btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,61,145,.12)}
+  @media (max-width:520px){.thumb{height:180px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Grand B Store</div>
+  <p>Jual HP Beacukai • Kualitas Terjamin • Harga Terbaik</p>
+</header>
+
+<main class="container">
+  <section style="margin-bottom:18px">
+    <h2 style="margin:0 0 8px">Produk Unggulan</h2>
+    <div style="color:#6b7280">Klik tombol "Pesan" untuk menyalin ringkasan pesanan (atau gunakan WA jika ingin otomatisasi).</div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <div class="thumb">
+        <img src="/mnt/data/f0cc852c-d48f-4062-8e05-3f0360e83547.png" alt="iPhone 11 Pro Max">
+      </div>
+      <div class="meta">
+        <h3>IPHONE 11 PRO MAX 256GB (BEACUKAI)</h3>
+        <div class="price">Rp 1.350.000</div>
+        <p style="margin:0 0 12px;color:#374151">Performa chipset A13 Bionic yang masih andal untuk tugas sehari-hari dan gaming ringan, daya tahan baterai yang awet.</p>
+        <div class="actions" style="margin-top:auto">
+          <a class="btn" href="#" onclick="addToClipboard('IPHONE 11 PRO MAX 256GB (BEACUKAI) - Rp 1.350.000')">Pesan</a>
+          <a class="btn ghost" href="https://wa.me/62812xxxxxxx?text=Saya%20mau%20pesan%20iPhone%2011%20Pro%20Max" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">
+        <img src="/mnt/data/f75adb62-0472-451b-96d0-29b1a305cc0d.png" alt="iPhone 12 Pro Max">
+      </div>
+      <div class="meta">
+        <h3>IPHONE 12 PRO MAX 256GB (BEACUKAI)</h3>
+        <div class="price">Rp 2.850.000</div>
+        <p style="margin:0 0 12px;color:#374151">Sistem tiga kamera canggih dengan sensor LiDAR, daya tahan baterai yang baik, dukungan 5G, serta desain premium dan tahan air.</p>
+        <div class="actions" style="margin-top:auto">
+          <a class="btn" href="#" onclick="addToClipboard('IPHONE 12 PRO MAX 256GB (BEACUKAI) - Rp 2.850.000')">Pesan</a>
+          <a class="btn ghost" href="https://wa.me/62812xxxxxxx?text=Saya%20mau%20pesan%20iPhone%2012%20Pro%20Max" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">
+        <img src="/mnt/data/e3fdb97a-cd78-4eb6-9030-e8ee5639e35b.png" alt="iPhone 13 Pro Max">
+      </div>
+      <div class="meta">
+        <h3>IPHONE 13 PRO MAX 256GB (BEACUKAI)</h3>
+        <div class="price">Rp 3.850.000</div>
+        <p style="margin:0 0 12px;color:#374151">Performa chip A15 Bionic yang masih tangguh, layar Super Retina XDR 120Hz ProMotion yang mulus.</p>
+        <div class="actions" style="margin-top:auto">
+          <a class="btn" href="#" onclick="addToClipboard('IPHONE 13 PRO MAX 256GB (BEACUKAI) - Rp 3.850.000')">Pesan</a>
+          <a class="btn ghost" href="https://wa.me/62812xxxxxxx?text=Saya%20mau%20pesan%20iPhone%2013%20Pro%20Max" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">
+        <img src="/mnt/data/3a781210-99ca-47d8-8e68-b14db87d4412.png" alt="iPhone 14 Pro Max">
+      </div>
+      <div class="meta">
+        <h3>IPHONE 14 PRO MAX 256GB (BEACUKAI)</h3>
+        <div class="price">Rp 4.850.000</div>
+        <p style="margin:0 0 12px;color:#374151">Sistem kamera Pro yang canggih dengan sensor utama 48 MP, dan daya tahan baterai yang lebih lama.</p>
+        <div class="actions" style="margin-top:auto">
+          <a class="btn" href="#" onclick="addToClipboard('IPHONE 14 PRO MAX 256GB (BEACUKAI) - Rp 4.850.000')">Pesan</a>
+          <a class="btn ghost" href="https://wa.me/62812xxxxxxx?text=Saya%20mau%20pesan%20iPhone%2014%20Pro%20Max" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">
+        <img src="/mnt/data/757a2382-6867-4fce-bbb4-ccc982adb86a.png" alt="iPhone 15 Pro Max">
+      </div>
+      <div class="meta">
+        <h3>IPHONE 15 PRO MAX 256GB (BEACUKAI)</h3>
+        <div class="price">Rp 5.850.000</div>
+        <p style="margin:0 0 12px;color:#374151">Port USB-C dengan kecepatan transfer data lebih cepat, kamera lebih canggih, dan layar ProMotion 120Hz yang responsif.</p>
+        <div class="actions" style="margin-top:auto">
+          <a class="btn" href="#" onclick="addToClipboard('IPHONE 15 PRO MAX 256GB (BEACUKAI) - Rp 5.850.000')">Pesan</a>
+          <a class="btn ghost" href="https://wa.me/62812xxxxxxx?text=Saya%20mau%20pesan%20iPhone%2015%20Pro%20Max" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Grand B Store • Hubungi: 0812-XXXX-XXXX
+  </footer>
+</main>
+
+<script>
+  document.getElementById('year').innerText = new Date().getFullYear();
+  function addToClipboard(text){
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(text).then(()=>alert('Ringkasan pesanan disalin: ' + text));
+    } else {
+      prompt('Salin teks pesanan ini:', text);
+    }
+  }
+</script>
+</body>
+</html>
